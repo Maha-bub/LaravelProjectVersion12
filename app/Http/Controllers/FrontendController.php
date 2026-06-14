@@ -19,4 +19,9 @@ class FrontendController extends Controller
     return view('welcome');
    } 
 
+
+   public function contact(){
+    return view('contact');
+   }
+
 }
